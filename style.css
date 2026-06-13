@@ -8,7 +8,7 @@
 }
 
 /* =========================
-   NAVBAR
+   NAVBAR Wala section
 ========================= */
 
 .custom-navbar {
@@ -73,7 +73,7 @@
 }
 
 /* =========================
-   HERO SECTION
+   HERO SECTION Wala section 
 ========================= */
 
 .hero-section {
@@ -121,7 +121,7 @@
 }
 
 /* =========================
-   SEARCH BOX
+   SEARCH BOX Wala section 
 ========================= */
 
 .property-search {
@@ -180,7 +180,7 @@
 }
 
 /* =========================
-   HERO STATS
+   HERO STATS Wala section 
 ========================= */
 
 .hero-stats {
@@ -200,7 +200,7 @@
 }
 
 /* =========================
-   RESPONSIVE
+   RESPONSIVE Wala Section
 ========================= */
 
 @media (max-width: 768px) {
@@ -221,7 +221,7 @@
 /* ------------------ */
 
 /* =========================
-   FEATURED PROPERTIES
+   FEATURED PROPERTIES 
 ========================= */
 
 .featured-properties {
@@ -411,9 +411,7 @@
   margin-bottom: 20px;
 }
 
-/* =========================
-   FEATURES
-========================= */
+
 
 /* =========================
    FEATURED PROPERTIES
@@ -570,7 +568,7 @@
   margin-bottom: 20px;
 }
 
-/* Feature */
+
 
 /* =========================
    PROPERTIES SECTION
