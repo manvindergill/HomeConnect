@@ -107,12 +107,12 @@
                         <div class="row g-3">
 
                             <div class="col-lg-4">
-                                <input type="text" class="form-control search-input"
+                                <input type="text" id="locationInput" class="form-control search-input"
                                     placeholder="Enter location, city, or area...">
                             </div>
 
                             <div class="col-lg-3">
-                                <select class="form-select search-input">
+                                <select id="budgetInput" class="form-select search-input">
                                     <option>Budget</option>
                                     <option>₹20L - ₹50L</option>
                                     <option>₹50L - ₹1Cr</option>
@@ -121,7 +121,7 @@
                             </div>
 
                             <div class="col-lg-2">
-                                <select class="form-select search-input">
+                                <select id="bhkInput" class="form-select search-input">
                                     <option>BHK</option>
                                     <option>1 BHK</option>
                                     <option>2 BHK</option>
@@ -131,9 +131,9 @@
                             </div>
 
                             <div class="col-lg-3">
-                                <a href="listing.html" class="btn search-btn w-100">
+                                <button id="searchBtn" class="btn search-btn w-100">
                                     Search
-                                </a>
+                                </button>
                             </div>
 
                         </div>
@@ -187,19 +187,15 @@
 
                 <!-- Card 1 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Gurugram" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="">
                             <span class="property-tag">FOR RENT</span>
-                            <div class="property-info">
-                                <span>🛏 3</span>
-                                <span>🛁 2</span>
-                                <span>📐 1950 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Light And Modern House</h4>
-                            <p>📍 Austin, Texas</p>
+                            <p> Gurugram</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -208,40 +204,33 @@
                 </div>
 
                 <!-- Card 2 -->
-                <div4 class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card" data-city="Jaipur" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d" alt="">
                             <span class="property-tag sale">FOR SALE</span>
-                            <div class="property-info">
-                                <span>🛏 4</span>
-                                <span>🛁 3</span>
-                                <span>📐 2200 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
-                            <h4>Luxury Family Villa</h4>
-                            <p>📍 Miami, Florida</p>
+                            <h4>Family Villa</h4>
+                            <p> Jaipur, Rajasthan</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
                         </div>
                     </div>
-                </div4 <!-- Card 3 -->
+                </div>
+                <!-- Card 3 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Delhi" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="">
                             <span class="property-tag">FOR RENT</span>
-                            <div class="property-info">
-                                <span>🛏 3</span>
-                                <span>🛁 2</span>
-                                <span>📐 1800 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Modern Brick House</h4>
-                            <p>📍 Chicago, Illinois</p>
+                            <p> Delhi, India</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -251,19 +240,15 @@
 
                 <!-- Card 4 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Mumbai" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750" alt="">
                             <span class="property-tag">FOR RENT</span>
-                            <div class="property-info">
-                                <span>🛏 2</span>
-                                <span>🛁 2</span>
-                                <span>📐 1500 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Beautiful Duplex Home</h4>
-                            <p>📍 Seattle, Washington</p>
+                            <p>Mumbai, India</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -273,21 +258,17 @@
 
                 <!-- Card 5 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Goa" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="">
                             <span class="property-tag sale">FOR SALE</span>
-                            <div class="property-info">
-                                <span>🛏 5</span>
-                                <span>🛁 4</span>
-                                <span>📐 2800 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Light And Modern House</h4>
 
                             <p>
-                                📍 Austin, Texas
+                                Goa, India
                             </p>
                             <button class="btn property-btn">
                                 View Details
@@ -298,19 +279,15 @@
 
                 <!-- Card 6 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Dubai" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
                             <span class="property-tag">FOR RENT</span>
-                            <div class="property-info">
-                                <span>🛏 3</span>
-                                <span>🛁 2</span>
-                                <span>📐 1700 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Stylish City Home</h4>
-                            <p>📍 New York City</p>
+                            <p> Dubai, UAE</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -321,19 +298,15 @@
 
                 <!-- Card 7 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Jaisalmer" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858" alt="">
                             <span class="property-tag sale">FOR SALE</span>
-                            <div class="property-info">
-                                <span>🛏 4</span>
-                                <span>🛁 3</span>
-                                <span>📐 2100 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Contemporary Villa</h4>
-                            <p>📍 Denver, Colorado</p>
+                            <p> Jaisalmer, India</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -343,19 +316,15 @@
 
                 <!-- Card 8 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Punjab" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1448630360428-65456885c650" alt="">
                             <span class="property-tag">FOR RENT</span>
-                            <div class="property-info">
-                                <span>🛏 3</span>
-                                <span>🛁 2</span>
-                                <span>📐 1900 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Elegant Suburban House</h4>
-                            <p>📍 Dallas, Texas</p>
+                            <p> Punjab, India</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -365,19 +334,15 @@
 
                 <!-- card 9 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="property-card">
+                    <div class="property-card" data-city="Japan" data-bhk="4">
                         <div class="property-image">
                             <img src="https://images.unsplash.com/photo-1448630360428-65456885c650" alt="">
                             <span class="property-tag">FOR RENT</span>
-                            <div class="property-info">
-                                <span>🛏 3</span>
-                                <span>🛁 2</span>
-                                <span>📐 1900 m²</span>
-                            </div>
+
                         </div>
                         <div class="property-content">
                             <h4>Elegant Suburban House</h4>
-                            <p>📍 Dallas, Texas</p>
+                            <p> Japan</p>
                             <button class="btn property-btn">
                                 View Details
                             </button>
@@ -385,6 +350,11 @@
                     </div>
                 </div>
 
+            </div>
+
+            <div id="noResults" class="text-center mt-5" style="display:none;">
+                <h3>No Properties Found</h3>
+                <p>Try changing your search filters.</p>
             </div>
 
             <div class="text-center mt-5">

@@ -102,3 +102,56 @@ document.getElementById("prevBtn").addEventListener("click", () => {
 });
 
 renderTestimonials();
+
+const searchBtn = document.getElementById("searchBtn");
+
+searchBtn.addEventListener("click", () => {
+  const location = document
+    .getElementById("locationInput")
+    .value.toLowerCase()
+    .trim();
+
+  const bhk = document.getElementById("bhkInput").value;
+
+  const cards = document.querySelectorAll(".property-card");
+
+  let visibleCards = 0;
+
+  cards.forEach((card) => {
+    const city = card.dataset.city.toLowerCase().trim();
+    const cardBhk = card.dataset.bhk;
+
+    const locationMatch = location === "" || city.includes(location);
+
+    let bhkMatch = true;
+
+    if (bhk === "" || bhk === "BHK") {
+      bhkMatch = true;
+    } else if (bhk === "1 BHK") {
+      bhkMatch = cardBhk === "1";
+    } else if (bhk === "2 BHK") {
+      bhkMatch = cardBhk === "2";
+    } else if (bhk === "3 BHK") {
+      bhkMatch = cardBhk === "3";
+    } else if (bhk === "4 BHK+") {
+      bhkMatch = Number(cardBhk) >= 4;
+    }
+
+    const wrapper = card.closest(".col-lg-4, .col-lg-3, .col-md-6");
+
+    if (locationMatch && bhkMatch) {
+      wrapper.style.display = "block";
+      visibleCards++;
+    } else {
+      wrapper.style.display = "none";
+    }
+  });
+
+  const noResults = document.getElementById("noResults");
+
+  if (visibleCards === 0) {
+    noResults.style.display = "block";
+  } else {
+    noResults.style.display = "none";
+  }
+});
