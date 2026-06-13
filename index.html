@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HomeScape</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg custom-navbar">
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <div class="logo-icon">
+                        <i class="bi bi-house-door">
+                            <img src="./images/logo.png" alt="">
+                        </i>
+                    </div>
+                    <span class="logo-text">Home<span class="text-primary">Connect</span></span>
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="listing.html">Listings</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <a href="#" class="login-link">
+                            <i class="bi bi-person"></i>
+                            Login
+                        </a>
+
+                        <button class="btn post-btn">
+                            <i class="bi bi-plus-lg"></i>
+                            Post Property
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero-section">
+        <div class="hero-overlay">
+
+            <div class="container">
+
+                <div class="hero-content text-center">
+
+                    <span class="hero-badge">
+                        Trusted by 12,000+ Home Buyers
+                    </span>
+
+                    <h1>
+                        Discover Homes That Match
+                        <span>Your Lifestyle</span>
+                    </h1>
+
+                    <p>
+                        Explore apartments, villas, and premium properties
+                        across India's fastest growing cities.
+                    </p>
+
+                    <!-- Search Form -->
+                    <div class="property-search">
+
+                        <div class="search-tabs">
+                            <button id="rentBtn" class="tab-btn active">Rent</button>
+                            <button id="buyBtn" class="tab-btn">Buy</button>
+                        </div>
+
+                        <div class="row g-3">
+
+                            <div class="col-lg-4">
+                                <input type="text" class="form-control search-input"
+                                    placeholder="Enter location, city, or area...">
+                            </div>
+
+                            <div class="col-lg-3">
+                                <select class="form-select search-input">
+                                    <option>Budget</option>
+                                    <option>₹20L - ₹50L</option>
+                                    <option>₹50L - ₹1Cr</option>
+                                    <option>₹1Cr+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-2">
+                                <select class="form-select search-input">
+                                    <option>BHK</option>
+                                    <option>1 BHK</option>
+                                    <option>2 BHK</option>
+                                    <option>3 BHK</option>
+                                    <option>4 BHK+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3">
+                                <a href="listing.html" class="btn search-btn w-100">
+                                    Search
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="hero-stats">
+
+                        <div>
+                            <h3>12K+</h3>
+                            <p>Listings</p>
+                        </div>
+
+                        <div>
+                            <h3>35+</h3>
+                            <p>Cities</p>
+                        </div>
+
+                        <div>
+                            <h3>4.8★</h3>
+                            <p>Rating</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+
+    <section class="properties-section">
+
+        <div class="container">
+
+            <div class="section-header text-center">
+
+                <h2>Explore Our Properties</h2>
+
+                <p>
+                    Enjoy the variety of 100+ Different properties in the market!
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="">
+                            <span class="property-tag">FOR RENT</span>
+                            <div class="property-info">
+                                <span>🛏 3</span>
+                                <span>🛁 2</span>
+                                <span>📐 1950 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Light And Modern House</h4>
+                            <p>📍 Austin, Texas</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div4 class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d" alt="">
+                            <span class="property-tag sale">FOR SALE</span>
+                            <div class="property-info">
+                                <span>🛏 4</span>
+                                <span>🛁 3</span>
+                                <span>📐 2200 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Luxury Family Villa</h4>
+                            <p>📍 Miami, Florida</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div4 <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="">
+                            <span class="property-tag">FOR RENT</span>
+                            <div class="property-info">
+                                <span>🛏 3</span>
+                                <span>🛁 2</span>
+                                <span>📐 1800 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Modern Brick House</h4>
+                            <p>📍 Chicago, Illinois</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750" alt="">
+                            <span class="property-tag">FOR RENT</span>
+                            <div class="property-info">
+                                <span>🛏 2</span>
+                                <span>🛁 2</span>
+                                <span>📐 1500 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Beautiful Duplex Home</h4>
+                            <p>📍 Seattle, Washington</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="">
+                            <span class="property-tag sale">FOR SALE</span>
+                            <div class="property-info">
+                                <span>🛏 5</span>
+                                <span>🛁 4</span>
+                                <span>📐 2800 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Light And Modern House</h4>
+
+                            <p>
+                                📍 Austin, Texas
+                            </p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
+                            <span class="property-tag">FOR RENT</span>
+                            <div class="property-info">
+                                <span>🛏 3</span>
+                                <span>🛁 2</span>
+                                <span>📐 1700 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Stylish City Home</h4>
+                            <p>📍 New York City</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858" alt="">
+                            <span class="property-tag sale">FOR SALE</span>
+                            <div class="property-info">
+                                <span>🛏 4</span>
+                                <span>🛁 3</span>
+                                <span>📐 2100 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Contemporary Villa</h4>
+                            <p>📍 Denver, Colorado</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1448630360428-65456885c650" alt="">
+                            <span class="property-tag">FOR RENT</span>
+                            <div class="property-info">
+                                <span>🛏 3</span>
+                                <span>🛁 2</span>
+                                <span>📐 1900 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Elegant Suburban House</h4>
+                            <p>📍 Dallas, Texas</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 9 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1448630360428-65456885c650" alt="">
+                            <span class="property-tag">FOR RENT</span>
+                            <div class="property-info">
+                                <span>🛏 3</span>
+                                <span>🛁 2</span>
+                                <span>📐 1900 m²</span>
+                            </div>
+                        </div>
+                        <div class="property-content">
+                            <h4>Elegant Suburban House</h4>
+                            <p>📍 Dallas, Texas</p>
+                            <button class="btn property-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn load-btn">
+                    Load More
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="process-section">
+
+        <div class="container">
+
+            <div class="section-header text-center">
+
+                <span class="process-badge">
+                    SIMPLE PROCESS
+                </span>
+
+                <h2>
+                    How HomeConnect Works
+                </h2>
+
+                <p>
+                    Finding your dream home is just 4 simple steps away. No brokerage, no hassle.
+                </p>
+
+            </div>
+
+            <div class="process-wrapper">
+
+                <div class="process-line"></div>
+
+                <div class="row">
+
+                    <!-- Step 1 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="process-card">
+
+                            <div class="step-number">1</div>
+
+                            <div class="process-icon search-icon">
+                                <img src="./images/1.png" alt="Search">
+                            </div>
+
+                            <h4>Search Properties</h4>
+
+                            <p>
+                                Browse through thousands of verified listings in your preferred location and budget.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Step 2 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="process-card">
+
+                            <div class="step-number">2</div>
+
+                            <div class="process-icon shortlist-icon">
+                                <img src="./images/2.png" alt="Search">
+                            </div>
+
+                            <h4>Shortlist & Compare</h4>
+
+                            <p>
+                                Save your favorite properties and compare them side by side.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Step 3 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="process-card">
+
+                            <div class="step-number">3</div>
+
+                            <div class="process-icon contact-icon">
+                                <img src="./images/3.png" alt="Search">
+                            </div>
+
+                            <h4>Contact Owner Directly</h4>
+
+                            <p>
+                                Get owner details instantly and schedule property visits.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Step 4 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="process-card">
+
+                            <div class="step-number">4</div>
+
+                            <div class="process-icon move-icon">
+                                <img src="./images/4.png" alt="Search">
+                            </div>
+
+                            <h4>Move Into Your Home</h4>
+
+                            <p>
+                                Complete documentation and move into your dream home.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- why-choose-us -->
+
+    <section class="why-choose-us">
+
+        <div class="overlay">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <!-- Left Content -->
+
+                    <div class="col-lg-8">
+
+                        <div class="why-content">
+
+                            <h2>
+                                Why Our Service Is The Perfect Choice?
+                            </h2>
+
+                            <div class="divider"></div>
+
+                            <div class="row g-5 mt-4">
+
+                                <div class="col-md-6">
+
+                                    <div class="feature-box">
+
+                                        <h3>01.</h3>
+
+                                        <h4>Verified Listings</h4>
+
+                                        <p>
+                                            Browse thousands of genuine properties
+                                            verified by our expert team.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <div class="feature-box">
+
+                                        <h3>02.</h3>
+
+                                        <h4>Direct Contact</h4>
+
+                                        <p>
+                                            Connect directly with owners and agents
+                                            without unnecessary middlemen.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <div class="feature-box">
+
+                                        <h3>03.</h3>
+
+                                        <h4>Smart Search</h4>
+
+                                        <p>
+                                            Find properties using advanced filters
+                                            for location, budget and type.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <div class="feature-box">
+
+                                        <h3>04.</h3>
+
+                                        <h4>Trusted Support</h4>
+
+                                        <p>
+                                            Our team is always available to help
+                                            throughout your property journey.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right Form -->
+
+                    <div class="col-lg-4">
+
+                        <div class="inquiry-form">
+
+                            <h4>Real Estate Inquiry Form</h4>
+
+                            <hr>
+
+                            <form>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Inquiry Type
+                                    </label>
+
+                                    <select class="form-select">
+                                        <option>Renting Property</option>
+                                        <option>Buying Property</option>
+                                        <option>Commercial Property</option>
+                                    </select>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Name
+                                    </label>
+
+                                    <input type="text" class="form-control" placeholder="Manvinder Gill">
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Email
+                                    </label>
+
+                                    <input type="email" class="form-control" placeholder="Manvinder@gmail.com">
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Phone
+                                    </label>
+
+                                    <input type="text" class="form-control" placeholder="+9876543210">
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Message
+                                    </label>
+
+                                    <textarea class="form-control" rows="4" placeholder="Enter your message">
+                                </textarea>
+
+                                </div>
+
+                                <button class="btn submit-btn w-100">
+                                    Submit
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- post properties -->
+
+    <section class="post-property-section">
+
+        <div class="container">
+
+            <div class="post-header text-center">
+
+                <span class="post-badge">
+                    POST PROPERTY
+                </span>
+
+                <h2>
+                    List Your Property For Free
+                </h2>
+
+                <p>
+                    Reach thousands of potential tenants and buyers directly. No brokerage, no hidden charges.
+                </p>
+
+            </div>
+
+            <!-- Steps -->
+
+            <div class="steps-wrapper">
+
+                <div class="step-item active">
+                    <div class="step-circle">
+                        <img src="./images/Post-Property/property-type.png" alt="">
+                    </div>
+                    <span>Property Type</span>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-circle">
+                        <img src="./images/Post-Property/location.png" alt="">
+                    </div>
+                    <span>Location</span>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-circle">
+                        <img src="./images/Post-Property/rupee.png" alt="">
+                    </div>
+                    <span>Rent/Price</span>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-circle">
+                        <img src="./images/Post-Property/uploadImage.png" alt="">
+                    </div>
+                    <span>Upload Images</span>
+                </div>
+
+            </div>
+
+            <!-- Form Box -->
+
+            <div class="property-form-box">
+
+                <h4>
+                    What type of property are you listing?
+                </h4>
+
+                <div class="property-types-grid">
+
+                    <div class="property-option active">
+                        <img src="./images/Post-Property/apartment.png" alt="">
+                        <span>Apartment</span>
+                    </div>
+
+                    <div class="property-option">
+                        <img src="./images/Post-Property/Independenthouse.png" alt="">
+                        <span>Independent House</span>
+                    </div>
+
+                    <div class="property-option">
+                        <img src="./images/Post-Property/villa.png" alt="">
+                        <span>Villa</span>
+                    </div>
+
+                    <div class="property-option">
+                        <img src="./images/Post-Property/pg.png" alt="">
+                        <span>PG / Hostel</span>
+                    </div>
+
+                </div>
+
+                <div class="row mt-4 g-3">
+
+                    <div class="col-lg-4">
+                        <label>BHK Type</label>
+                        <select class="form-select custom-select">
+                            <option>1 BHK</option>
+                            <option>2 BHK</option>
+                            <option>3 BHK</option>
+                            <option>4 BHK</option>
+                        </select>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <label>Furnishing</label>
+                        <select class="form-select custom-select">
+                            <option>Fully Furnished</option>
+                            <option>Semi Furnished</option>
+                            <option>Unfurnished</option>
+                        </select>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <label>For</label>
+                        <select class="form-select custom-select">
+                            <option>Rent</option>
+                            <option>Sale</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-footer">
+
+                    <button class="back-btn">
+                        Back
+                    </button>
+
+                    <button class="continue-btn">
+                        Continue
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials + Final CTA section -->
+
+
+    <section class="testimonial-section">
+
+        <div class="container">
+
+            <div class="section-header text-center">
+
+                <span class="section-badge">
+                    Testimonials
+                </span>
+
+                <h2>
+                    What Our Clients Say
+                </h2>
+
+                <p>
+                    Real experiences from happy property buyers and tenants.
+                </p>
+
+            </div>
+
+            <div class="testimonial-slider">
+
+                <button class="testimonial-btn" id="prevBtn">
+                    <img src="/images/left.png" alt="">
+                </button>
+
+                <div class="testimonial-container" id="testimonialContainer">
+
+                </div>
+
+                <button class="testimonial-btn" id="nextBtn">
+                    <img src="/images/right.png" alt="">
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="footer-top">
+
+                <h3>Newsletter Signup</h3>
+
+                <form class="newsletter-form">
+
+                    <input type="email" placeholder="Enter your email">
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="footer-content">
+
+                <div class="footer-about">
+
+                    <div class="footer-logo">
+
+                        <img src="./images/logo.png" alt="Logo">
+
+                        <h2>HomeConnect</h2>
+
+                    </div>
+
+                    <p>
+                        Find verified properties, connect directly with owners,
+                        and discover your dream home without brokerage hassles.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Explore</h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="#">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Properties
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Services</h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="#">
+                                Buy Property
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Rent Property
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Post Property
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Property Support
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Contact</h4>
+
+                    <ul>
+
+                        <li>
+                            info@homeconnect.com
+                        </li>
+
+                        <li>
+                            +91 98765 43210
+                        </li>
+
+                        <li>
+                            Chandigarh, India
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 HomeConnect. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
